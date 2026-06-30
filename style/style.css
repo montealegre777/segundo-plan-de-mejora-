@@ -1,0 +1,56 @@
+
+        /* ============================================================
+           ESTILOS PERSONALIZADOS
+           ============================================================ */
+        
+        /* Imagen de fondo para toda la página */
+        body {
+            background-image: url('../img/fondo.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        /* Capa oscura semitransparente sobre la imagen para mejorar legibilidad */
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.55);
+            min-height: 100vh;
+            padding: 20px 0;
+        }
+
+        /* Estilo del título principal */
+        .titulo-principal {
+            color: #ffffff;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            font-weight: bold;
+            font-size: 2.2rem;
+        }
+
+        /* Tarjetas con fondo blanco semitransparente */
+        .card-custom {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        /* Encabezado de las tarjetas */
+        .card-header-custom {
+            background: linear-gradient(135deg, #0d6efd, #0a58ca);
+            color: white;
+            border-radius: 15px 15px 0 0;
+            padding: 15px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Tabla de ventas */
+        .tabla-ventas {
+            font-size: 0.9rem;
+        }
+        .tabla-ventas thead {
+            background-color: #0d6efd;
+            color: white;
+        }
